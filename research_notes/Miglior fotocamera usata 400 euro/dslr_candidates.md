@@ -188,3 +188,48 @@ Check the shutter count against the rated life (D7500 about 150k [NV], 80D 100k)
 - No official shutter rating was found for the 77D, 800D, D5600 or the Pentax bodies (KP and K-70 are often quoted at about 100k [NV]).
 - The rated 150k for the D7500 was not confirmed from a source in this session.
 - No Canon-specific Err-xx fault patterns for the 80D or 77D were found.
+
+## Q6. (Added constraint) The lens must be an 18-55mm: which 18-55 ships with each DSLR, and compatibility gotchas
+
+### Takeaway
+Every candidate mount has a cheap 18-55. The version matters more than the brand. On **Nikon**, look for the **AF-P DX 18-55 f/3.5-5.6G VR**: quiet stepper AF, VR, and fully compatible with the D3400, D3500, D5600 and D7500 (D500). On **Canon**, look for the **EF-S 18-55 IS STM**: IS, quiet STM, good with Dual Pixel AF. Avoid the **EF-S 18-55 III (no IS)** bundled in the 2000D/4000D kits. On **Pentax**, the weather-sealed **DA L 18-55 WR** (plastic mount) or the **DA 18-55 WR** (metal mount, Quick-Shift) matches the sealed K-70/KP bodies. The non-WR **DA L 18-55** wastes the sealing.
+
+### Cited Findings
+**Nikon**
+- Nikon lists the AF-P DX 18-55 VR as fully compatible with the D7500, D5600, D5500, D5300*, D3400, D3300* and the D500 and later (*firmware update required). Even compatible cameras may need a firmware update. — [Nikon USA refurbished AF-P 18-55 VR page](https://www.nikonusa.com/p/af-p-dx-nikkor-18-55mm-f35-56g-vr-refurbished/20059B/overview); [B&H](https://www.bhphotovideo.com/c/product/1275038-REG/nikon_20059_af_p_dx_nikkor_18_55mm.html)
+- Focus mode and VR on AF-P lenses are set from the camera menus, not from lens switches. That is why not every Nikon DSLR is compatible. The D3100, D3200, D5000, D5100, D7000 and D300 cannot drive AF-P (the electromagnetic focusing protocol is not supported). — [Thom Hogan, dslrbodies "Understanding the AF-P"](https://dslrbodies.com/lenses/lens-articles/general-nikon-lens-info/understanding-the-af-p.html); [Nikon USA](https://www.nikonusa.com/p/af-p-dx-nikkor-18-55mm-f35-56g-vr-refurbished/20059B/overview)
+- Limited-function bodies: on the Df, D4/D4s, D750 and D7200, VR cannot be switched off on AF-P DX lenses. On models released before the D3400, VR defaults to on. — [dslrbodies](https://dslrbodies.com/lenses/lens-articles/general-nikon-lens-info/understanding-the-af-p.html); [Nikon USA](https://www.nikonusa.com/en/nikon-products/product/refurbished-camera-lenses/af-p-dx-nikkor-18-55mm-f%252f3.5-5.6g-vr-refurbished.html)
+- There are two AF-P DX 18-55 variants, with VR (Nikon 20059) and without VR (Nikon 20060). — [B&H 20059](https://www.bhphotovideo.com/c/product/1275038-REG/nikon_20059_af_p_dx_nikkor_18_55mm.html); [B&H 20060](https://www.bhphotovideo.com/c/product/1275037-REG/nikon_20060_af_p_dx_nikkor_18_55mm.html)
+- The D3500 manual documents the AF-P DX 18-55 VR as its kit lens. — [Nikon D3500 manual](https://onlinemanual.nikonimglib.com/d3500/en/17_kit_lenses_01.html)
+- AF-P stepper AF is fast and quiet, and works brilliantly in live view. — [TechRadar D3500](https://www.techradar.com/reviews/nikon-d3500-review/3); lens review at [Photography Life](https://photographylife.com/reviews/nikon-18-55mm-dx-vr-af-p)
+
+**Canon**
+- The EF-S 18-55 III (no IS) is the cheapest, most basic, kit-only version, with a slower, louder AF motor and no stabilization. The IS STM has IS, a quiet STM motor that is good for video, and slightly better optics. The III is marginally brighter at the wide end (f/3.5 vs f/4 on the 2017 f/4-5.6 IS STM). — [Wikipedia EF-S 18-55](https://en.wikipedia.org/wiki/Canon_EF-S_18%E2%80%9355mm_lens); [Unique Photo Q&A](https://www.uniquephoto.com/community/qa/canon-ef-s-18-55mm-iii-vs-18-55mm-f4-56-is-stm-whats-different-and-which-has-better-image-quality); [Ken Rockwell 18-55 III](https://kenrockwell.com/canon/lenses/18-55mm-iii.htm)
+- "III" does not mean better than the "IS II". It is essentially the non-stabilized version of the same design. — [Unique Photo Q&A](https://www.uniquephoto.com/community/qa/does-the-canon-ef-s-18-55mm-iii-have-any-advantage-over-the-18-55mm-is-ii)
+
+**Pentax**
+- Versions: DA L 18-55 (plastic mount, no seal, about $50), DA L 18-55 WR (plastic mount, weather-resistant, about $80, about 220 g), and DA 18-55 WR (metal mount, weather-resistant, premium build). The DA L WR lacks Quick-Shift (full-time manual focus override). — [PentaxForums DA 18-55 WR review](https://www.pentaxforums.com/reviews/pentax-smc-da-18-55mm-f35-56-al-wr/introduction.html); [PentaxForums 18-55 WR article](https://www.pentaxforums.com/articles/review-news/pentax-18-55mm-wr-lens-review.html?src=reccat)
+- The WR, L WR and DA II share the same optics according to forum users. Wikipedia describes the DA II as a revised, sharper version, so this is not settled. — [PentaxForums thread](https://www.pentaxforums.com/forums/10-pentax-slr-lens-discussion/298055-18-55-vs-18-55-wr.html); [Wikipedia Pentax DA 18-55](https://en.wikipedia.org/wiki/Pentax_DA_18-55mm_lens)
+- Newer alternative (not an 18-55): the DA L 18-50 f/4-5.6 DC WR RE (158 g, retractable, silent DC AF). — [PentaxForums](https://www.pentaxforums.com/articles/review-news/retractable-pentax-18-50mm-first-impressions.html)
+
+### Inferences
+Usual 18-55 per body (from launch kit configurations; **[NV]** unless cited, so check each used listing's exact lens name):
+| Body | 18-55 typically bundled | Notes and gotchas |
+|---|---|---|
+| Nikon D3400 / D3500 | AF-P DX 18-55 VR, or AF-P non-VR in the cheapest kits (D3500 manual documents the AF-P VR) | Make sure the listing says **VR**. The non-VR AF-P is visibly cheaper and is a downgrade for handheld travel. |
+| Nikon D5600 | AF-P DX 18-55 VR (EU kits also 18-140 VR, 18-105 VR) [NV] | Fully compatible. Update the body firmware. |
+| Nikon D7500 | EU kits were mainly 18-140 VR or 18-105 VR; an 18-55 kit was rare [NV] | AF-P 18-55 VR is fully compatible, so buying body + used AF-P 18-55 VR separately (about 50-80 EUR used [NV]) is the way to meet the 18-55 constraint. |
+| Older Nikon bodies (D3200, D5100, D7000...) | AF-S DX 18-55 VR / VR II | **AF-P will not work on them.** Not a 2016+ issue, but a trap if a seller mixes an AF-P lens with an older body. |
+| Canon 80D | EF-S 18-55 IS STM, or 18-135 IS STM/USM kits [NV] | Fine. The 18-55 STM pairs well with DPAF. |
+| Canon 77D / 800D / 200D / 250D / 850D | EF-S 18-55 f/4-5.6 IS STM (2017 version) [NV] | Good kit lens. f/4 at the wide end. |
+| Canon 2000D | EF-S 18-55 IS II (some markets) or 18-55 III (no IS) [NV] | Check for **IS** in the lens name. |
+| Canon 4000D | EF-S 18-55 III, no IS [NV] | Double trap: weak body plus an unstabilized lens with a noisy motor. |
+| Pentax K-70 | DA L 18-55 WR (or 18-135 WR) [NV] | Keep the WR so the sealing is meaningful. |
+| Pentax KP | Often body-only. Can be paired with a DA L 18-55 WR or DA 18-55 WR [NV] | Body IBIS stabilizes any 18-55, so the lack of lens IS is irrelevant on Pentax. |
+
+- Other gotchas: Canon **EF-S** lenses fit only APS-C Canon bodies, not the 6D II (full frame), so an 18-55 constraint effectively rules out the 6D II and K-1 (DA lenses only crop on the K-1). Nikon DX 18-55 on a full-frame FX body (D610, D750, D780) forces DX crop mode. These are references only, but this is another reason the full-frame options don't fit.
+- For "body + 18-55" pricing: a used 18-55 sells for about 40-90 EUR separately [NV], so the gap between "body only" and "body + kit" in listings should be small. A seller charging much more for the 18-55 is overpricing it.
+
+### Gaps
+- No official source confirming exact Italian/EU kit SKUs per body (which 18-55 version shipped with the 2000D in Italy, or whether the D7500 had an 18-55 kit in the EU).
+- No used-price data was collected for the individual 18-55 variants.
