@@ -176,3 +176,78 @@ Illustrative only. Body+kit and accessory figures are unsourced assumptions that
 - No sourced used body+kit prices for Italy (outside my scope; see the body-price notes).
 - No sourced EUR prices for spare batteries (original or third-party) or SD cards.
 - No sourced prices for budget third-party APS-C primes (TTArtisan, 7Artisans, Viltrox) or for M42/MD adapters.
+
+## Q8. (Added constraint) The lens MUST be an 18-55mm: availability, quality and used price per mount
+
+### Takeaway
+Native 18-55 zooms exist for Canon EF-S, Canon EF-M, Nikon F (AF-P and AF-S), Fujifilm X (XF 18-55 f/2.8-4), Pentax K (DA 18-55 WR / DA L) and Sony E (older SEL1855). There is no native 18-55 for Micro Four Thirds, Nikon Z DX or Canon RF(-S).
+
+- Best optics, by a wide margin: Fujifilm XF 18-55 f/2.8-4. It is also the only one about a stop brighter. It costs about 284-419 EUR used on MPB EU, which on its own eats most of a 400 EUR budget.
+- Cheapest: Canon EF-S 18-55 IS STM (about 57-87 EUR used, MPB EU) and Nikon AF-P DX 18-55 VR (about $48-88 used, MPB US; no EUR price found). Both are optically decent for kit zooms, and both are usually bundled with the body at almost no extra cost.
+- So: Canon EF-S or Nikon F DSLR makes the 18-55 constraint cheapest, and Fujifilm X makes it best. For bodies from 2016 onward, Nikon's AF-P compatibility problem is irrelevant.
+
+### Cited Findings
+
+**Fujifilm XF 18-55mm f/2.8-4 R LM OIS**
+- Consensus favours it heavily over the XC 15-45: "the much better choice for image quality". — [DPReview forum](https://www.dpreview.com/forums/thread/4342723); [Fujirumors](https://www.fujirumors.com/fujinon-xc-15-45-muffin-zoom-review-detail-is-reproduced-very-well-for-such-a-compact-and-affordable-lens/)
+- MPB EU used listings:
+  - Good: 284 EUR and 314 EUR
+  - Excellent: mostly 379-394 EUR
+  - Like new: 419 EUR
+  
+  Category snapshots disagree ("€204-€339" in one, "€134-€419" in another). — [MPB EU product](https://www.mpb.com/en-eu/product/fujifilm-xf-18-55mm-f-2-8-4-r-lm-ois); [MPB EU SKU 3661542](https://www.mpb.com/en-eu/product/fujifilm-xf-18-55mm-f-2-8-4-r-lm-ois/sku-3661542)
+
+**Canon EF-S 18-55mm f/3.5-5.6 IS STM (vs IS II)**
+- MPB EU category page: "12 available used from €57 - €81". Individual listings at 71 EUR (Good, some with sticky rubber grips) and 87 EUR (Excellent). — [MPB EU](https://www.mpb.com/en-eu/product/canon-ef-s-18-55mm-f-3-5-5-6-is-stm); [MPB EU SKU 3913465](https://www.mpb.com/en-eu/product/canon-ef-s-18-55mm-f-3-5-5-6-is-stm/sku-3913465)
+- STM vs IS II: The-Digital-Picture finds the IS II "slightly sharper at 55mm" and the STM with "minor advantages" at wider focal lengths. "Neither is going to be renowned for sharpness." — [The-Digital-Picture](https://the-digital-picture.com/Reviews/Canon-EF-S-18-55mm-f-3.5-5.6-IS-STM-Lens.aspx)
+- Photozone: the STM's centre sharpness is high from f/5.6 to f/11, with edges weaker than the centre. Photozone's older IS II retest called its resolution "amazing" on a 15 MP 50D. — [Photozone STM](https://photozone.de/canon-eos/831-canon_1855_3556stmis?start=1); [Photozone IS II](https://www.photozone.de/canon-eos/404-canon_1855_3556is_50d?start=1); [Lenstip IS II summary](https://www.lenstip.com/304.11-Lens_review-Canon_EF-S_18-55_mm_f_3.5-5.6_IS_II_Summary.html)
+- Note: a later EF-S 18-55 f/4-5.6 IS STM (one-third stop slower) also exists. It was the kit lens on some 2017+ bodies. — [Digital Camera World](https://www.digitalcameraworld.com/reviews/canon-ef-s-18-55mm-f4-56-is-stm-review); [The-Digital-Picture](https://the-digital-picture.com/Reviews/Canon-EF-S-18-55mm-f-4-5.6-IS-STM-Lens.aspx)
+
+**Canon EF-M 18-55mm f/3.5-5.6 IS STM**
+- DXOMark's review is titled "good performance, bargain price". Ken Rockwell calls its optical performance "superb" but criticises the manual focus ring. — [DXOMark](https://www.dxomark.com/canon-ef-m-18-55mm-f3-5-5-6-is-stm-lens-review-good-performance-bargain-price/); [Ken Rockwell](https://kenrockwell.com/canon/eos-m/18-55mm-stm.htm); [Photozone test](https://www.Photozone.de/canon-eos/1035-canon_m1855_3556)
+- Later EOS M bodies (M50, M6 II, M200) were commonly bundled with the EF-M 15-45 rather than the 18-55. This is general knowledge, not sourced here. The EF-M mount is discontinued (see Q6).
+
+**Nikon AF-P DX 18-55mm VR vs AF-S DX 18-55 VR II**
+- AF-P vs the newer Z DX 16-50: the Z lens beats the AF-P wide open at the short end, and the two are "very similar" elsewhere. Photography Life found the AF-P roughly equal at 18mm and slightly sharper at other focal lengths compared with the earlier 18-55. — [N-Photo via PressReader](https://www.pressreader.com/australia/nphoto/20210603/283914525782881); [Photography Life](https://photographylife.com/reviews/nikon-18-55mm-dx-vr-af-p/3)
+- MPB US: "173 available used from $48 - $85". Good-condition units at about $63-78 and Like new at about $80-88. No MPB EU price was found. — [MPB US](https://www.mpb.com/en-us/product/nikon-af-p-dx-nikkor-18-55mm-f-3-5-5-6g-vr)
+- Compatibility: AF-P lenses do not work on older bodies such as the D3100, D3200, D5100 and D7000. The D3300, D5300, D5500, D600 and D610 need the latest firmware. — [Nikon Rumors](https://nikonrumors.com/2018/02/07/reminder-the-new-af-p-nikkor-lenses-are-not-compatilble-with-older-nikon-dslr-cameras.aspx/amp/); [Thom Hogan, dslrbodies](https://dslrbodies.com/lenses/lens-articles/general-nikon-lens-info/understanding-the-af-p.html); [MPB help: Nikon lens compatibility](https://intercom.help/mpbcom/en/articles/4498719-nikon-dslr-lens-compatibility)
+
+**Pentax smc DA 18-55mm f/3.5-5.6 AL WR (and DA L)**
+- Photozone measured "very pronounced" barrel distortion (about 3%) at 18mm, with low chromatic aberration. — [Photozone](https://www.photozone.de/pentax/641-pentax1855f3556wr?start=1)
+- Pentax Forums finds it "quite soft until F8" at the wide end. The WR shares the optical formula of the DA 18-55 II, adding weather sealing. Stiftung Warentest (test.de) rated its image quality "befriedigend" (2.7). — [Pentax Forums review](https://www.pentaxforums.com/articles/review-news/pentax-18-55mm-wr-lens-review.html?src=reccat); [Pentax Forums user reviews](https://www.pentaxforums.com/lensreviews/SMC-Pentax-DA-18-55mm-F3.5-5.6-WR-Weather-Resistant-Version-Zoom-Lens.html?page=2); [test.de](https://www.test.de/Objektive-im-Test-Tele-Zoom-Festbrennweiten-Standardzoom-4981913-detail/2016171O!IC13007-0355-00/)
+- No used EUR price was found.
+
+**Sony E 18-55mm f/3.5-5.6 OSS (SEL1855, older NEX-era kit lens) vs 16-50 PZ**
+- Photozone says the SEL1855 "may perform decently" on 14-16 MP NEX bodies, but its capabilities are "clearly overstrained" on Sony's 24 MP sensors. Lenstip reports very good centre resolution and weaker edges. — [Photozone SEL1855 re-test](https://photozone.de/sony-alpha-aps-c-lens-tests/724-sony1855f3556oss); [Lenstip summary](https://www.lenstip.com/293.11-Lens_review-Sony_E_18-55_mm_f_3.5-5.6_OSS_Summary.html)
+- Photozone gave the 16-50 PZ a poor result (1.5 stars) on the 24 MP NEX-7. An owner of both says the 16-50 "does distort and vignette heavily" and that the 18-55 is better for image quality. That opinion is anecdotal. — [Photozone forum thread](https://forum.photozone.de/printthread.php?tid=1631)
+- No used EUR price was found. Every Sony APS-C body from 2016 on (a6300/a6400/a6100/a6000 kits) shipped with the 16-50 PZ, not the 18-55 (general knowledge), so the 18-55 would have to be bought separately.
+
+**Mounts with no native 18-55**
+- Micro Four Thirds: no 18-55. The 14-42 (Olympus 14-42 EZ / II R, Panasonic 14-42) gives the same field of view, about 28-84mm equivalent at crop 2x. This is arithmetic and general knowledge, not separately sourced.
+- Nikon Z DX: Nikon makes the 16-50 VR and 18-140 VR natively. The Z 16-50 beats the AF-P 18-55 wide open at the short end. — [N-Photo via PressReader](https://www.pressreader.com/australia/nphoto/20210603/283914525782881). From general knowledge (not sourced here): an F-mount AF-P 18-55 can be used through the FTZ adapter, but that adds cost and bulk and makes little sense.
+- Canon RF / RF-S: no RF-S 18-55. The kits are the RF-S 18-45 and 18-150. The EF-S 18-55 fits via the EF-EOS R adapter. All of this is general knowledge, not sourced here. An EOS RP-class full-frame body would need EF-S lenses to work in crop mode, so an 18-55 does not suit it.
+
+### Inferences
+**Ranking by optical quality**, with strong evidence at the top and weaker, mixed evidence below:
+1. Fujifilm XF 18-55 f/2.8-4: clearly best, and the only bright one.
+2. Canon EF-M 18-55 IS STM: favourable reviews.
+3. Canon EF-S 18-55 IS STM (or IS II, roughly equivalent) and Nikon AF-P DX 18-55 VR: about tied, good for kit zooms.
+4. Pentax DA 18-55 WR: soft wide open until about f/8, about 3% distortion. Its plus is weather sealing.
+5. Sony SEL1855: overstrained on 24 MP. Probably still slightly better than the 16-50 PZ, but it is not the kit lens on 2016+ Sony bodies.
+
+Positions 2-4 are close, and the sources use different methods and sensor resolutions, so treat this as a coarse ranking.
+
+**Cheapest way to satisfy "must be 18-55":** a Canon EF-S DSLR kit (EOS 2000D/4000D/200D/250D/800D/77D with the EF-S 18-55 IS STM or f/4-5.6 IS STM) or a Nikon DX DSLR kit (D3400/D3500/D5600/D7500 with the AF-P 18-55 VR). All Nikon DX DSLRs from 2016 onward support AF-P (D3400 and later), so AF-P incompatibility only matters if someone buys a pre-2016 body like a D3200, D5100 or D7000. The lens itself is worth only about 55-90 EUR used, so it adds almost nothing to the kit price. That leaves room in a 400-500 EUR budget for a fast prime (EF 50/1.8 STM or AF-S DX 35/1.8G, about 80-130 EUR).
+
+**Best 18-55 for the money:** Fujifilm X with the XF 18-55. It gives the best optics and f/2.8 at the wide end (useful for depth of field), plus Fuji's dial ergonomics for teaching (Q5). But at about 284-419 EUR for the lens alone, a 2016+ Fuji body with the XF 18-55 probably runs above 400 EUR and near or above 500 EUR. This is an unsourced inference, so it should be checked against the body-price notes.
+
+**Middle options:**
+- Canon EF-M (an M50 with the 18-55 IS STM) gives a good 18-55 on a mirrorless body with an EVF, but on a dead mount.
+- Pentax K (K-70/KF with the DA 18-55 WR) gives weather sealing but the weakest optics and an uncertain future.
+
+**Systems that cannot meet the constraint natively:** Micro Four Thirds, Nikon Z DX, Canon RF/RF-S, and Sony E in practice (the 18-55 is old, discontinued and not bundled with 2016+ bodies). Recommend asking whether "18-55" really means "a standard kit zoom of about 28-85mm equivalent". If so, the MFT 14-42, Nikon Z 16-50 and Sony 16-50 satisfy the intent.
+
+### Gaps
+- No EUR used price was found for the Nikon AF-P 18-55 (only USD), the Nikon AF-S 18-55 VR II, the Pentax DA 18-55 WR, the Canon EF-M 18-55 or the Sony SEL1855.
+- No single lab source ranks all the 18-55s on the same sensor. The ranking is assembled from mixed-method reviews.
+- No source checked for Subito or eBay.it 18-55 prices.
